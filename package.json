@@ -38,5 +38,6 @@
   "engines": {
     "node": ">=22.22.2"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "description": "cTg Psicología — web del centro"
 }

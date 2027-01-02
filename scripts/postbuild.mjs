@@ -8,8 +8,10 @@
  */
 import { cpSync, existsSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const ROOT = new URL('../', import.meta.url).pathname;
+// fileURLToPath evita la ruta /C:/... que produce .pathname en Windows.
+const ROOT = fileURLToPath(new URL('../', import.meta.url));
 
 const HELP = `postbuild — copia assets a la salida standalone
 
